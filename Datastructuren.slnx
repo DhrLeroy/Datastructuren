@@ -1,17 +1,17 @@
 <Solution>
-  <Folder Name="/Oefeningen/">
-    <Project Path="Oefening 1/Oefening 1.csproj" Id="a587aa79-cb7c-4ee7-9e81-cf9a44237ce5" />
-    <Project Path="Oefening 10/Oefening 10.csproj" Id="5409eaff-cd16-4492-9435-aa21c4946106" />
-    <Project Path="Oefening 11/Oefening 11.csproj" Id="11b8bbc0-f69c-4aba-99aa-8e3fe0388caf" />
-    <Project Path="Oefening 12/Oefening 12.csproj" Id="6ca81410-e7a1-49fe-b2a9-85859c8c2f48" />
-    <Project Path="Oefening 2/Oefening 2.csproj" Id="28cd5d61-2d71-4662-8501-7f2e6f8a8c3a" />
-    <Project Path="Oefening 3/Oefening 3.csproj" Id="49093924-cc02-4bb8-9287-cf78b8dd9939" />
-    <Project Path="Oefening 4/Oefening 4.csproj" Id="cd8260e2-6cbe-4e2e-90d1-6e5e30943add" />
-    <Project Path="Oefening 5/Oefening 5.csproj" Id="82a2490a-bac0-4d6e-b12e-7e0fa0746c64" />
-    <Project Path="Oefening 6/Oefening 6.csproj" Id="d61ab932-34bf-4fc3-bde2-226a744cd84a" />
-    <Project Path="Oefening 7/Oefening 7.csproj" />
-    <Project Path="Oefening 8/Oefening 8.csproj" Id="38878e16-4361-4c49-b110-a046aa38bb3d" />
-    <Project Path="Oefening 9/Oefening 9.csproj" Id="9c1e9279-6f0b-49fa-9659-9e3e6d5224b7" />
+  <Folder Name="/Oefeningen Queue, Stack/">
+    <Project Path="Oefening 1/Oefening Queue, Stack - 1.csproj" Id="a587aa79-cb7c-4ee7-9e81-cf9a44237ce5" />
+    <Project Path="Oefening 10/Oefening Queue, Stack - 10.csproj" Id="5409eaff-cd16-4492-9435-aa21c4946106" />
+    <Project Path="Oefening 11/Oefening Queue, Stack - 11.csproj" Id="11b8bbc0-f69c-4aba-99aa-8e3fe0388caf" />
+    <Project Path="Oefening 12/Oefening Queue, Stack - 12.csproj" Id="6ca81410-e7a1-49fe-b2a9-85859c8c2f48" />
+    <Project Path="Oefening 2/Oefening Queue, Stack - 2.csproj" Id="28cd5d61-2d71-4662-8501-7f2e6f8a8c3a" />
+    <Project Path="Oefening 3/Oefening Queue, Stack - 3.csproj" Id="49093924-cc02-4bb8-9287-cf78b8dd9939" />
+    <Project Path="Oefening 4/Oefening Queue, Stack - 4.csproj" Id="cd8260e2-6cbe-4e2e-90d1-6e5e30943add" />
+    <Project Path="Oefening 5/Oefening Queue, Stack - 5.csproj" Id="82a2490a-bac0-4d6e-b12e-7e0fa0746c64" />
+    <Project Path="Oefening 6/Oefening Queue, Stack - 6.csproj" Id="d61ab932-34bf-4fc3-bde2-226a744cd84a" />
+    <Project Path="Oefening 7/Oefening Queue, Stack - 7.csproj" />
+    <Project Path="Oefening 8/Oefening Queue, Stack - 8.csproj" Id="38878e16-4361-4c49-b110-a046aa38bb3d" />
+    <Project Path="Oefening 9/Oefening Queue, Stack - 9.csproj" Id="9c1e9279-6f0b-49fa-9659-9e3e6d5224b7" />
   </Folder>
   <Folder Name="/Taak - Versie 1/">
     <Project Path="Taak - Oefening 1/Taak - Versie 1 - Oefening 1.csproj" />
