@@ -30,4 +30,11 @@
     <Project Path="Taak - Oefening 4/Taak - Versie 1 - Oefening 4.csproj" />
     <Project Path="Taak - Oefening 5/Taak - Versie 1 - Oefening 5.csproj" />
   </Folder>
+  <Folder Name="/Taak - Versie 2/">
+    <Project Path="Taak - Versie 2 - Oefening 1/Taak - Versie 2 - Oefening 1.csproj" />
+    <Project Path="Taak - Versie 2 - Oefening 2/Taak - Versie 2 - Oefening 2.csproj" Id="de762684-2f9b-4041-b722-435f6b2c9064" />
+    <Project Path="Taak - Versie 2 - Oefening 3/Taak - Versie 2 - Oefening 3.csproj" Id="9fb2b646-e4dc-4264-848a-087fe0f859d5" />
+    <Project Path="Taak - Versie 2 - Oefening 4/Taak - Versie 2 - Oefening 4.csproj" Id="38a251df-ff62-4a82-8954-127592872395" />
+    <Project Path="Taak - Versie 2 - Oefening 5/Taak - Versie 2 - Oefening 5.csproj" Id="14d2292a-3922-42fa-b76f-f1618ee91ccd" />
+  </Folder>
 </Solution>
