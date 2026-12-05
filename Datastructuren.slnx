@@ -1,4 +1,14 @@
 <Solution>
+  <Folder Name="/Oefeningen HashSet, SortedSet/">
+    <Project Path="Oefening HashSet - 1/Oefening HashSet - 1.csproj" Id="8db2c4d8-dcbf-4b2e-9419-e56a8b7c3ec1" />
+    <Project Path="Oefening HashSet - 2/Oefening HashSet - 2.csproj" Id="ae3789ac-ceeb-44fa-ad96-ea94758ad748" />
+    <Project Path="Oefening HashSet - 3/Oefening HashSet - 3.csproj" Id="b5dcb255-58d3-44ed-af74-0c05c7a273b7" />
+    <Project Path="Oefening HashSet - 4/Oefening HashSet - 4.csproj" Id="a45ba1e4-5efe-4039-84f0-ee7919ebae40" />
+    <Project Path="Oefening HashSet - 5/Oefening HashSet - 5.csproj" Id="5ce1686a-01c7-4389-ad8b-e3c08cc2bea1" />
+    <Project Path="Oefening HashSet - 6/Oefening HashSet - 6.csproj" Id="d405706b-35af-4de1-b12d-74da87b035bd" />
+    <Project Path="Oefening HashSet - 7/Oefening HashSet - 7.csproj" Id="fc6283bb-14d1-4b56-91dc-167991a607cb" />
+    <Project Path="Oefening HashSet - 8/Oefening HashSet - 8.csproj" Id="2130ecb7-6cd0-48c8-b660-f76e33bd7145" />
+  </Folder>
   <Folder Name="/Oefeningen Queue, Stack/">
     <Project Path="Oefening 1/Oefening Queue, Stack - 1.csproj" Id="a587aa79-cb7c-4ee7-9e81-cf9a44237ce5" />
     <Project Path="Oefening 10/Oefening Queue, Stack - 10.csproj" Id="5409eaff-cd16-4492-9435-aa21c4946106" />
